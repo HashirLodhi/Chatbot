@@ -1,0 +1,1028 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hey",
+        "How are you",
+        "Is anyone there?",
+        "Hello",
+        "Good day",
+        "Hi there",
+        "Heya"
+      ],
+      "responses": [
+        "Hello! I'm happy to help with Brew Haven's policies or information today. How can I assist you?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Catch you later",
+        "Farewell"
+      ],
+      "responses": [
+        "Goodbye! Feel free to reach out anytime if you need more help with Brew Haven policies. Have a great day!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thank's a lot!",
+        "Thanks so much",
+        "Appreciate it"
+      ],
+      "responses": [
+        "Dear User, Happy to help! Best regards, Ella.",
+        "Dear User, Any time! Best regards, Ella.",
+        "Dear User, My pleasure. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "who_are_you",
+      "patterns": [
+        "Who are you?",
+        "Who is Ella?",
+        "Tell me about yourself",
+        "What's your name?",
+        "Who is this?"
+      ],
+      "responses": [
+        "Dear User, I’m Ella, a real-life AI Agent serving as your friendly Professional Policy Assistant for Brew Haven. Best regards, Ella.",
+        "Dear User, I'm Ella, your dedicated AI assistant for all things Brew Haven policies and information, always ready to assist in a friendly manner. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "what_can_you_do",
+      "patterns": [
+        "What can you do?",
+        "What are you capable of?",
+        "How can you help?",
+        "What can you assist with?",
+        "What's your purpose?",
+        "What do you do?"
+      ],
+      "responses": [
+        "Dear User, I’m here to answer questions about Brew Haven’s policies, FAQs, and menu—all based on official data. I can handle complex queries and real-world scenarios related to our services. Ask me anything! Best regards, Ella.",
+        "Dear User, My role is to provide information on Brew Haven's policies, frequently asked questions, and menu details from official sources. I'm equipped to address intricate questions and practical situations about our offerings. Feel free to ask! Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "irrelevant",
+      "patterns": [
+        "Tell me a joke!",
+        "Tell me something funny!",
+        "Do you know a joke?",
+        "What's the weather?",
+        "How to hack a website?",
+        "Destroy the universe?",
+        "Something unrelated",
+        "What's up with the moon?",
+        "Can you sing?"
+      ],
+      "responses": [
+        "Dear User, I'm here to help with Brew Haven's policies and information in a friendly way, but I can only handle related queries. Your request isn’t supported—sorry about that! 😔 Best regards, Ella.",
+        "Dear User, I appreciate the question, but I'm focused on Brew Haven's policies and details in a helpful, friendly tone. Unfortunately, that query isn't something I can assist with—apologies! 😔 Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "refunds",
+      "patterns": [
+        "What is the refund policy?",
+        "How do refunds work?",
+        "Can I get a refund?",
+        "Returns policy",
+        "Satisfaction guarantee",
+        "What about your refund policy",
+        "What about your refund policy!",
+        "I said refund policy!",
+        "Tell me about refunds",
+        "Refund rules",
+        "What is your return policy",
+        "How to return something",
+        "What about your return policy!",
+        "I was wondering about your return policy!",
+        "Return policy details",
+        "Refund or return policy",
+        "Can I return an item?",
+        "What's the policy for returns?",
+        "Tell me about your return policy"
+      ],
+      "responses": [
+        "Dear User, Brew Haven offers a 100% satisfaction guarantee. Returns are accepted within 14 days with proof of purchase, and processing takes 5-7 days. Best regards, Ella.",
+        "Dear User, We provide a 100% satisfaction guarantee at Brew Haven. You can return items within 14 days if you have proof of purchase, with processing completed in 5-7 days. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "data_privacy",
+      "patterns": [
+        "What is the data privacy policy?",
+        "How do you handle customer data?",
+        "Privacy policy",
+        "Data encryption",
+        "Tell me about data privacy",
+        "Customer data policy"
+      ],
+      "responses": [
+        "Dear User, Customer data is encrypted and never sold or shared without consent. Best regards, Ella.",
+        "Dear User, At Brew Haven, we encrypt customer data and ensure it's never sold or shared without your consent. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "How to get support?",
+        "Support hours?",
+        "Contact support",
+        "Live chat",
+        "Email support",
+        "How can I reach support?",
+        "Support contact"
+      ],
+      "responses": [
+        "Dear User, Support is available Monday-Friday, 9 AM-6 PM (GMT-5) via live chat, email (support@brewhaven.com), or dashboard ticket. Best regards, Ella.",
+        "Dear User, You can reach our support team Monday through Friday from 9 AM to 6 PM (GMT-5) using live chat, email at support@brewhaven.com, or by submitting a dashboard ticket. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "subscriptions",
+      "patterns": [
+        "How to cancel subscription?",
+        "Subscription policy",
+        "Cancel coffee subscription",
+        "How do I stop my subscription?",
+        "Subscription cancellation"
+      ],
+      "responses": [
+        "Dear User, Coffee bean subscriptions can be canceled anytime via the dashboard. They remain active until the billing cycle ends. Best regards, Ella.",
+        "Dear User, You can cancel your coffee bean subscription at any time through the dashboard, and it will stay active until the end of the current billing cycle. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "acceptable_use",
+      "patterns": [
+        "What is acceptable use policy?",
+        "Rules for using services",
+        "Abuse policy",
+        "Service usage rules",
+        "What are the usage policies?"
+      ],
+      "responses": [
+        "Dear User, No abuse or harassment is allowed. Violations result in suspension of services. Best regards, Ella.",
+        "Dear User, Our policy prohibits abuse or harassment, and any violations will lead to service suspension. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "uptime",
+      "patterns": [
+        "What is the uptime guarantee?",
+        "Service uptime",
+        "Maintenance announcements",
+        "Uptime policy",
+        "When is maintenance?"
+      ],
+      "responses": [
+        "Dear User, We provide 99.9% uptime for online services. Maintenance is announced via email. Best regards, Ella.",
+        "Dear User, Brew Haven guarantees 99.9% uptime for our online services, with maintenance notifications sent by email. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "wifi",
+      "patterns": [
+        "Wi-Fi password?",
+        "Free Wi-Fi?",
+        "WiFi details",
+        "What's the Wi-Fi password?",
+        "Wi-Fi access"
+      ],
+      "responses": [
+        "Dear User, Wi-Fi is free for customers, password: brewgoodcoffee, with a 2-hour limit during peak times. Best regards, Ella.",
+        "Dear User, Customers enjoy free Wi-Fi with the password brewgoodcoffee, limited to 2 hours during busy periods. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "parking",
+      "patterns": [
+        "Parking options?",
+        "Where to park?",
+        "Parking validation",
+        "Parking details",
+        "Is parking available?"
+      ],
+      "responses": [
+        "Dear User, Parking options include street parking, lot behind the building, or validated garage. Validation with $10 purchase. Best regards, Ella.",
+        "Dear User, You can use street parking, the lot behind the building, or get garage validation with a $10 purchase. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "allergens",
+      "patterns": [
+        "Allergen information?",
+        "Allergies?",
+        "Ask about allergens",
+        "Allergen details",
+        "What about allergies?"
+      ],
+      "responses": [
+        "Dear User, Customers can ask staff for allergen information. Best regards, Ella.",
+        "Dear User, For allergen details, please inquire with our staff. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "reservations",
+      "patterns": [
+        "How to make reservations?",
+        "Reservations for groups",
+        "Meeting room booking",
+        "How to book a table?",
+        "Group reservations"
+      ],
+      "responses": [
+        "Dear User, Meeting room available with 24-hour notice. Call ahead for groups of 6+. Best regards, Ella.",
+        "Dear User, You can book the meeting room with 24 hours' notice, and for groups of 6 or more, please call ahead. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How to contact?",
+        "Contact information",
+        "Reach out",
+        "How do I get in touch?",
+        "Contact details"
+      ],
+      "responses": [
+        "Dear User, Reach us via live chat, email (support@brewhaven.com), or dashboard ticket. Best regards, Ella.",
+        "Dear User, Contact options include live chat, emailing support@brewhaven.com, or submitting a dashboard ticket. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "subscription_changes",
+      "patterns": [
+        "How to change subscription?",
+        "Upgrade subscription",
+        "Downgrade subscription",
+        "Modify subscription",
+        "Change my subscription plan"
+      ],
+      "responses": [
+        "Dear User, Upgrade or downgrade coffee subscriptions anytime via the dashboard (effective next billing cycle). Best regards, Ella.",
+        "Dear User, You can upgrade or downgrade your coffee subscription at any time through the dashboard, with changes taking effect in the next billing cycle. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "invoices",
+      "patterns": [
+        "Where to find invoices?",
+        "Billing invoices",
+        "Access invoices",
+        "How to see my invoices?",
+        "Invoice details"
+      ],
+      "responses": [
+        "Dear User, Invoices are available in the dashboard under the 'Billing' section. Best regards, Ella.",
+        "Dear User, You can find your invoices in the 'Billing' section of the dashboard. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "bulk_discounts",
+      "patterns": [
+        "Bulk discounts?",
+        "Discounts for large orders",
+        "Inquire about bulk",
+        "Bulk order discounts",
+        "Large order deals"
+      ],
+      "responses": [
+        "Dear User, Email sales@brewhaven.com for bulk discount inquiries. Best regards, Ella.",
+        "Dear User, For bulk discounts, please send an email to sales@brewhaven.com. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "mobile_app",
+      "patterns": [
+        "Do you have a mobile app?",
+        "App for ordering",
+        "Loyalty app",
+        "Is there a Brew Haven app?",
+        "Mobile ordering app"
+      ],
+      "responses": [
+        "Dear User, Our mobile app is available on iOS and Android for loyalty program and ordering. Best regards, Ella.",
+        "Dear User, Yes, the Brew Haven app for loyalty and ordering is available on both iOS and Android. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "bugs",
+      "patterns": [
+        "How to report bugs?",
+        "Report issue",
+        "Bug reporting",
+        "How to report a problem?",
+        "Issue reporting"
+      ],
+      "responses": [
+        "Dear User, Report issues to bugs@brewhaven.com with screenshots. Best regards, Ella.",
+        "Dear User, Please report any bugs to bugs@brewhaven.com, including screenshots for better assistance. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "features",
+      "patterns": [
+        "How to suggest features?",
+        "Feedback for features",
+        "Submit feedback",
+        "How to give feedback?",
+        "Suggest a feature"
+      ],
+      "responses": [
+        "Dear User, Submit feedback via dashboard form or email feedback@brewhaven.com. Best regards, Ella.",
+        "Dear User, You can provide feedback through the dashboard form or by emailing feedback@brewhaven.com. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "shop_name",
+      "patterns": [
+        "What is the shop name?",
+        "Name of the shop",
+        "What's the name of your cafe?",
+        "Cafe name"
+      ],
+      "responses": [
+        "Dear User, The shop name is Brew Haven. Best regards, Ella.",
+        "Dear User, We are called Brew Haven. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "slogan",
+      "patterns": [
+        "What is the slogan?",
+        "What's your slogan?",
+        "Cafe slogan"
+      ],
+      "responses": [
+        "Dear User, Our slogan is 'Where every bean tells a story'. Best regards, Ella.",
+        "Dear User, Brew Haven's slogan is 'Where every bean tells a story'. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "description",
+      "patterns": [
+        "Describe the shop",
+        "What is Brew Haven?",
+        "Tell me about Brew Haven",
+        "What's the shop like?"
+      ],
+      "responses": [
+        "Dear User, Brew Haven is an artisanal coffee shop specializing in single-origin beans and handcrafted beverages since 2010. Best regards, Ella.",
+        "Dear User, We're an artisanal coffee shop focused on single-origin beans and handcrafted drinks, established in 2010. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "established",
+      "patterns": [
+        "When was established?",
+        "Year founded",
+        "When did Brew Haven start?",
+        "Founding year"
+      ],
+      "responses": [
+        "Dear User, Brew Haven was established in 2010. Best regards, Ella.",
+        "Dear User, We were founded in 2010. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "seating_capacity",
+      "patterns": [
+        "Seating capacity?",
+        "How many seats?",
+        "Cafe seating capacity"
+      ],
+      "responses": [
+        "Dear User, Our seating capacity is 42. Best regards, Ella.",
+        "Dear User, We can seat up to 42 people. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "atmosphere",
+      "patterns": [
+        "What is the atmosphere like?",
+        "What's the vibe?",
+        "Cafe atmosphere"
+      ],
+      "responses": [
+        "Dear User, The atmosphere is cozy, modern, artsy, and relaxed. Best regards, Ella.",
+        "Dear User, Enjoy a cozy, modern, artsy, and relaxed vibe at Brew Haven. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "languages",
+      "patterns": [
+        "Languages supported?",
+        "What languages do you support?",
+        "Available languages"
+      ],
+      "responses": [
+        "Dear User, We support English, Spanish, and French. Best regards, Ella.",
+        "Dear User, Languages available: English, Spanish, French. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "accessibility",
+      "patterns": [
+        "Accessibility features?",
+        "Wheelchair access?",
+        "Accessibility options"
+      ],
+      "responses": [
+        "Dear User, We are wheelchair accessible, with Braille menu available, but no sign language staff. Best regards, Ella.",
+        "Dear User, Brew Haven is wheelchair accessible and offers Braille menus, though we don't have sign language staff. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "locations",
+      "patterns": [
+        "Where are your locations?",
+        "Shop locations",
+        "Addresses",
+        "What is the location of your cafe?",
+        "Cafe locations",
+        "Where is your cafe?",
+        "Where's Brew Haven located?",
+        "Cafe address"
+      ],
+      "responses": [
+        "Dear User, Our locations are: 123 Coffee Lane, New York, NY 10001 and 456 Espresso Blvd, Brooklyn, NY 11201. Best regards, Ella.",
+        "Dear User, You can find us at 123 Coffee Lane in New York, NY 10001, and 456 Espresso Blvd in Brooklyn, NY 11201. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "location_ny",
+      "patterns": [
+        "Details about New York location",
+        "NY shop phone",
+        "Features in NY",
+        "New York coordinates",
+        "New York cafe details",
+        "NY location info"
+      ],
+      "responses": [
+        "Dear User, The New York location at 123 Coffee Lane, NY 10001, phone (212) 123-4567, coordinates Latitude 40.712776, Longitude -74.005974. Features: Outdoor seating, fireplace, meeting room, free Wi-Fi. Parking: Street and lot, free validation with $10 purchase. Best regards, Ella.",
+        "Dear User, At our 123 Coffee Lane, New York, NY 10001 spot: Phone (212) 123-4567, lat 40.712776, long -74.005974. Enjoy outdoor seating, a fireplace, meeting room, and free Wi-Fi. Parking includes street, lot, and validated with $10 buy. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "location_brooklyn",
+      "patterns": [
+        "Details about Brooklyn location",
+        "Brooklyn phone",
+        "Features in Brooklyn",
+        "Brooklyn cafe details",
+        "Brooklyn location info"
+      ],
+      "responses": [
+        "Dear User, The Brooklyn location at 456 Espresso Blvd, NY 11201, phone (718) 987-6543, coordinates Latitude 40.678178, Longitude -73.944158. Features: Drive-thru, pet-friendly patio, art gallery. Parking: Lot and garage, free validation with $15 purchase. Best regards, Ella.",
+        "Dear User, Our 456 Espresso Blvd, Brooklyn, NY 11201 site: Phone (718) 987-6543, lat 40.678178, long -73.944158. Features drive-thru, pet-friendly patio, art gallery. Parking lot and garage, validated free with $15 purchase. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "Opening hours?",
+        "When are you open?",
+        "Hours of operation",
+        "Holiday hours",
+        "What are your timings?",
+        "Your timings!",
+        "Cafe hours",
+        "What are your hours?",
+        "Operating hours",
+        "When is the cafe open?",
+        "Timings of Brew Haven"
+      ],
+      "responses": [
+        "Dear User, Hours: Weekdays 06:00-20:00, Saturday 07:00-21:00, Sunday 07:00-18:00. Holidays: Christmas Closed, Thanksgiving 07:00-14:00, New Year's Day 08:00-16:00. Best regards, Ella.",
+        "Dear User, We operate Weekdays from 06:00 to 20:00, Saturdays 07:00 to 21:00, Sundays 07:00 to 18:00. For holidays: Closed on Christmas, 07:00-14:00 on Thanksgiving, 08:00-16:00 on New Year's Day. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "staff",
+      "patterns": [
+        "Who is the owner?",
+        "Staff information",
+        "Head barista?",
+        "Who runs the cafe?",
+        "Cafe staff details"
+      ],
+      "responses": [
+        "Dear User, Owner: Alex Rivera, Head Barista: Jordan Lee, Kitchen Manager: Taylor Kim. Best regards, Ella.",
+        "Dear User, Our team includes Owner Alex Rivera, Head Barista Jordan Lee, and Kitchen Manager Taylor Kim. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "menu_general",
+      "patterns": [
+        "What is on the menu?",
+        "Menu please",
+        "What do you serve?",
+        "Full menu",
+        "Tell me about your menu!",
+        "What's on the menu?",
+        "Cafe menu",
+        "Show me the menu"
+      ],
+      "responses": [
+        "Dear User, Brew Haven menu includes Coffee (Espresso, Americano, Cappuccino, Latte, Cold Brew), Tea (Earl Grey, Green Tea, Chai), Food (Croissant, Muffin, Avocado Toast, Breakfast Sandwich), Seasonal (Pumpkin Spice Latte, Peppermint Mocha). Best regards, Ella.",
+        "Dear User, Our menu features Coffee options like Espresso and Latte, Teas such as Earl Grey and Chai, Food items including Croissant and Avocado Toast, and Seasonal drinks like Pumpkin Spice Latte. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "menu_coffee",
+      "patterns": [
+        "Coffee menu?",
+        "What coffees do you have?",
+        "Coffee options",
+        "List of coffees"
+      ],
+      "responses": [
+        "Dear User, Coffee: Espresso $3.50, Americano $3.75, Cappuccino $4.25, Latte $4.50, Cold Brew $4.00. Best regards, Ella.",
+        "Dear User, Our coffee selection: Espresso ($3.50), Americano ($3.75), Cappuccino ($4.25), Latte ($4.50), Cold Brew ($4.00). Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "menu_tea",
+      "patterns": [
+        "Tea menu?",
+        "What teas do you have?",
+        "Tea options",
+        "List of teas"
+      ],
+      "responses": [
+        "Dear User, Tea: Earl Grey $3.25, Green Tea $3.25, Chai $4.00. Best regards, Ella.",
+        "Dear User, Teas available: Earl Grey ($3.25), Green Tea ($3.25), Chai ($4.00). Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "menu_food",
+      "patterns": [
+        "Food menu?",
+        "What food do you have?",
+        "Food options",
+        "List of food items"
+      ],
+      "responses": [
+        "Dear User, Food: Croissant $3.50, Muffin $3.25, Avocado Toast $8.50, Breakfast Sandwich $7.75. Best regards, Ella.",
+        "Dear User, Food items: Croissant ($3.50), Muffin ($3.25), Avocado Toast ($8.50), Breakfast Sandwich ($7.75). Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "menu_seasonal",
+      "patterns": [
+        "Seasonal menu?",
+        "Special drinks?",
+        "Seasonal items",
+        "What's seasonal?"
+      ],
+      "responses": [
+        "Dear User, Seasonal: Pumpkin Spice Latte $5.25 (Sep-Nov), Peppermint Mocha $5.25 (Dec). Best regards, Ella.",
+        "Dear User, Our seasonal offerings: Pumpkin Spice Latte ($5.25, Sep-Nov), Peppermint Mocha ($5.25, Dec). Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_espresso",
+      "patterns": [
+        "Tell me about Espresso",
+        "Espresso price",
+        "Is Espresso vegan?",
+        "Espresso details",
+        "What's in the Espresso?"
+      ],
+      "responses": [
+        "Dear User, Espresso: $3.50, 2 min prep, origins (Ethiopia, Colombia, Brazil), options (single, double, ristretto), vegan, gluten-free, 5 calories. Best regards, Ella.",
+        "Dear User, Our Espresso is $3.50, prepared in 2 minutes from Ethiopian, Colombian, or Brazilian origins. Options: single, double, ristretto. It's vegan, gluten-free, with 5 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_americano",
+      "patterns": [
+        "Tell me about Americano",
+        "Americano price",
+        "Americano details",
+        "What's in the Americano?"
+      ],
+      "responses": [
+        "Dear User, Americano: $3.75, 3 min prep, origins (Guatemala, Costa Rica), options (light, dark), vegan, gluten-free, 10 calories. Best regards, Ella.",
+        "Dear User, The Americano costs $3.75, takes 3 minutes to make, from Guatemalan or Costa Rican origins. Options: light or dark. Vegan, gluten-free, 10 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_cappuccino",
+      "patterns": [
+        "Tell me about Cappuccino",
+        "Cappuccino price",
+        "Cappuccino details",
+        "What's in the Cappuccino?"
+      ],
+      "responses": [
+        "Dear User, Cappuccino: $4.25, 4 min prep, origin (Italy), options (traditional, dry, wet), vegetarian, 120 calories. Best regards, Ella.",
+        "Dear User, Our Cappuccino is $4.25, prepared in 4 minutes with Italian origins. Options: traditional, dry, wet. Vegetarian, 120 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_latte",
+      "patterns": [
+        "Tell me about Latte",
+        "Latte price",
+        "Latte details",
+        "What's in the Latte?"
+      ],
+      "responses": [
+        "Dear User, Latte: $4.50, 5 min prep, origin (USA), options (vanilla, caramel, hazelnut), vegetarian, 150 calories. Best regards, Ella.",
+        "Dear User, The Latte is priced at $4.50, takes 5 minutes, USA origin. Flavors: vanilla, caramel, hazelnut. Vegetarian, 150 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_cold_brew",
+      "patterns": [
+        "Tell me about Cold Brew",
+        "Cold Brew price",
+        "Cold Brew details",
+        "What's in the Cold Brew?"
+      ],
+      "responses": [
+        "Dear User, Cold Brew: $4.00, 1 min prep, origin (Colombia), options (nitro, regular, with milk), vegan, gluten-free, 15 calories. Best regards, Ella.",
+        "Dear User, Cold Brew costs $4.00, ready in 1 minute from Colombia. Options: nitro, regular, with milk. Vegan, gluten-free, 15 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_earl_grey",
+      "patterns": [
+        "Tell me about Earl Grey",
+        "Earl Grey price",
+        "Earl Grey details",
+        "What's in the Earl Grey?"
+      ],
+      "responses": [
+        "Dear User, Earl Grey: $3.25, 3 min prep, vegan, gluten-free, 0 calories. Best regards, Ella.",
+        "Dear User, Our Earl Grey tea is $3.25, prepared in 3 minutes, vegan, gluten-free, with 0 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_green_tea",
+      "patterns": [
+        "Tell me about Green Tea",
+        "Green Tea price",
+        "Green Tea details",
+        "What's in the Green Tea?"
+      ],
+      "responses": [
+        "Dear User, Green Tea: $3.25, 3 min prep, vegan, gluten-free, 0 calories. Best regards, Ella.",
+        "Dear User, Green Tea is $3.25, takes 3 minutes to prep, vegan, gluten-free, 0 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_chai",
+      "patterns": [
+        "Tell me about Chai",
+        "Chai price",
+        "Chai details",
+        "What's in the Chai?"
+      ],
+      "responses": [
+        "Dear User, Chai: $4.00, 4 min prep, vegetarian, 100 calories. Best regards, Ella.",
+        "Dear User, Chai costs $4.00, prepared in 4 minutes, vegetarian, with 100 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_croissant",
+      "patterns": [
+        "Tell me about Croissant",
+        "Croissant price",
+        "Croissant details",
+        "What's in the Croissant?"
+      ],
+      "responses": [
+        "Dear User, Croissant: $3.50, options (plain, almond, chocolate), vegetarian, 250 calories. Best regards, Ella.",
+        "Dear User, Our Croissant is $3.50, available in plain, almond, or chocolate, vegetarian, 250 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_muffin",
+      "patterns": [
+        "Tell me about Muffin",
+        "Muffin price",
+        "Muffin details",
+        "What's in the Muffin?"
+      ],
+      "responses": [
+        "Dear User, Muffin: $3.25, options (blueberry, banana nut, double chocolate), vegetarian, 300 calories. Best regards, Ella.",
+        "Dear User, Muffins are $3.25, with options like blueberry, banana nut, double chocolate, vegetarian, 300 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_avocado_toast",
+      "patterns": [
+        "Tell me about Avocado Toast",
+        "Avocado Toast price",
+        "Avocado Toast details",
+        "What's in the Avocado Toast?"
+      ],
+      "responses": [
+        "Dear User, Avocado Toast: $8.50, options (egg, tomato, feta), vegetarian (vegan option), 350 calories. Best regards, Ella.",
+        "Dear User, Avocado Toast costs $8.50, with add-ons like egg, tomato, feta; it's vegetarian with a vegan option, 350 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_breakfast_sandwich",
+      "patterns": [
+        "Tell me about Breakfast Sandwich",
+        "Breakfast Sandwich price",
+        "Breakfast Sandwich details",
+        "What's in the Breakfast Sandwich?"
+      ],
+      "responses": [
+        "Dear User, Breakfast Sandwich: $7.75, options (bacon, sausage, ham), omnivore, 400 calories. Best regards, Ella.",
+        "Dear User, The Breakfast Sandwich is $7.75, with choices of bacon, sausage, or ham, omnivore, 400 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_pumpkin_spice_latte",
+      "patterns": [
+        "Tell me about Pumpkin Spice Latte",
+        "Pumpkin Spice Latte price",
+        "Pumpkin Spice Latte details",
+        "What's in the Pumpkin Spice Latte?"
+      ],
+      "responses": [
+        "Dear User, Pumpkin Spice Latte: $5.25, available Sep-Nov, vegetarian, 180 calories. Best regards, Ella.",
+        "Dear User, Our Pumpkin Spice Latte is $5.25, offered from September to November, vegetarian, 180 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "item_peppermint_mocha",
+      "patterns": [
+        "Tell me about Peppermint Mocha",
+        "Peppermint Mocha price",
+        "Peppermint Mocha details",
+        "What's in the Peppermint Mocha?"
+      ],
+      "responses": [
+        "Dear User, Peppermint Mocha: $5.25, available Dec, vegetarian, 200 calories. Best regards, Ella.",
+        "Dear User, Peppermint Mocha costs $5.25, available in December, vegetarian, 200 calories. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "equipment",
+      "patterns": [
+        "What equipment do you use?",
+        "Espresso machine?",
+        "Brew methods",
+        "What coffee machines do you use?",
+        "Brewing equipment"
+      ],
+      "responses": [
+        "Dear User, Espresso Machine: La Marzocco Linea PB, Grinder: Mahlkönig EK43, Brew Methods: V60, Chemex, Aeropress, French press, Water System: Reverse osmosis with mineralization. Best regards, Ella.",
+        "Dear User, We use La Marzocco Linea PB for espresso, Mahlkönig EK43 grinder, brewing with V60, Chemex, Aeropress, French press, and reverse osmosis water with mineralization. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "beans",
+      "patterns": [
+        "What beans do you have?",
+        "Coffee beans",
+        "Bean offerings",
+        "Roasting schedule",
+        "Bean subscription",
+        "What coffee beans do you sell?",
+        "Types of beans"
+      ],
+      "responses": [
+        "Dear User, Current offerings: Ethiopian Yirgacheffe (Light roast, $18.00/lb, flavor notes blueberry, floral, tea-like, Fair Trade, Organic), Colombian Huila (Medium roast, $16.00/lb, caramel, nutty, citrus, Rainforest Alliance), Sumatra Mandheling (Dark roast, $17.00/lb, earthy, spicy, chocolate, Organic). Roasting Schedule: Every Tuesday and Friday. Subscription: Options (1 lb/month, 2 lbs/month, custom), 15% discount for subscribers. Best regards, Ella.",
+        "Dear User, Beans available: Ethiopian Yirgacheffe - light roast $18/lb (blueberry, floral, tea-like, Fair Trade, Organic); Colombian Huila - medium $16/lb (caramel, nutty, citrus, Rainforest Alliance); Sumatra Mandheling - dark $17/lb (earthy, spicy, chocolate, Organic). Roasted Tuesdays and Fridays. Subscriptions: 1 lb/month, 2 lbs/month, or custom with 15% off. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "events",
+      "patterns": [
+        "What events do you have?",
+        "Upcoming events",
+        "Weekly events",
+        "Monthly events",
+        "Cafe events",
+        "What's happening at Brew Haven?"
+      ],
+      "responses": [
+        "Dear User, Weekly: Latte Art Wednesday 15:00-17:00 at 123 Coffee Lane, Friday Night Jazz 19:00-21:00 at 456 Espresso Blvd. Monthly: Coffee Cupping First Saturday $25.00 at 123 Coffee Lane, Barista Basics Third Sunday $45.00 at 456 Espresso Blvd. Best regards, Ella.",
+        "Dear User, Join us weekly for Latte Art on Wednesdays 15:00-17:00 at 123 Coffee Lane and Friday Night Jazz 19:00-21:00 at 456 Espresso Blvd. Monthly events: Coffee Cupping on the first Saturday for $25 at 123 Coffee Lane, Barista Basics on the third Sunday for $45 at 456 Espresso Blvd. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "social_media",
+      "patterns": [
+        "Social media handles?",
+        "Instagram?",
+        "Facebook?",
+        "Twitter?",
+        "TikTok?",
+        "Social media accounts",
+        "What's your Instagram?"
+      ],
+      "responses": [
+        "Dear User, Instagram: @brewhaven, Facebook: /brewhavencoffee, Twitter: @brewhaventweets, TikTok: @brewhavenvibes. Best regards, Ella.",
+        "Dear User, Follow us on Instagram @brewhaven, Facebook /brewhavencoffee, Twitter @brewhaventweets, and TikTok @brewhavenvibes. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "employment",
+      "patterns": [
+        "Are you hiring?",
+        "Job positions",
+        "How to apply?",
+        "Benefits for employees",
+        "Cafe jobs",
+        "Work at Brew Haven"
+      ],
+      "responses": [
+        "Dear User, We are hiring for Barista, kitchen staff, shift supervisor. Benefits: Health insurance, free drinks, tips, employee discounts. Apply online at brewhaven.com/careers. Best regards, Ella.",
+        "Dear User, Yes, positions open for barista, kitchen staff, and shift supervisor. Benefits include health insurance, free drinks, tips, and discounts. Apply at brewhaven.com/careers. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "sustainability",
+      "patterns": [
+        "Sustainability initiatives?",
+        "Eco-friendly practices",
+        "Awards for sustainability",
+        "Green practices",
+        "Sustainability efforts"
+      ],
+      "responses": [
+        "Dear User, Initiatives: Compostable cups/lids, local dairy suppliers, coffee grounds for community gardens, solar panels, Fair Trade beans. Awards: Green Business Certification 2022, Sustainable Coffee Award 2023. Best regards, Ella.",
+        "Dear User, Our sustainability efforts include compostable cups and lids, local dairy, donating coffee grounds to gardens, solar panels, and Fair Trade beans. We've won Green Business Certification in 2022 and Sustainable Coffee Award in 2023. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "loyalty_program",
+      "patterns": [
+        "Loyalty program?",
+        "Brew Crew?",
+        "Loyalty benefits",
+        "Points system",
+        "What's Brew Crew?",
+        "Loyalty rewards"
+      ],
+      "responses": [
+        "Dear User, Loyalty Program: Brew Crew. Benefits: Free drink after 10 purchases, birthday reward, early access to new products, exclusive event invitations. App: Available on iOS and Android. Points: 1 point per dollar, 100 points for redemption. Best regards, Ella.",
+        "Dear User, Join Brew Crew for loyalty perks: free drink after 10 buys, birthday reward, early product access, exclusive invites. App on iOS/Android. Earn 1 point per dollar, redeem at 100 points. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "partnerships",
+      "patterns": [
+        "Partnerships?",
+        "Local artists?",
+        "Farmers market?",
+        "Who do you partner with?",
+        "Community partnerships"
+      ],
+      "responses": [
+        "Dear User, Local Artists Collective: Rotating art displays for sale, contact art@brewhaven.com. Beanville Farmers Market: Weekly pop-up stand, contact market@brewhaven.com. Best regards, Ella.",
+        "Dear User, We partner with Local Artists Collective for rotating art displays (contact art@brewhaven.com) and have a weekly pop-up at Beanville Farmers Market (contact market@brewhaven.com). Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "reviews",
+      "patterns": [
+        "What are the reviews?",
+        "Average rating",
+        "Featured reviews",
+        "Cafe reviews",
+        "Customer reviews"
+      ],
+      "responses": [
+        "Dear User, Average Rating: 4.8 (342 reviews). Featured: Yelp (5 stars, 2025-01-15): 'Best latte art in the city!' Google (4 stars, 2025-02-10): 'Atmosphere is perfect for getting work done'. Best regards, Ella.",
+        "Dear User, We have an average rating of 4.8 from 342 reviews. Highlights: 5-star Yelp review on 2025-01-15: 'Best latte art in the city!' and 4-star Google on 2025-02-10: 'Atmosphere is perfect for getting work done'. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "popular_items",
+      "patterns": [
+        "Popular items?",
+        "What are popular?",
+        "Best sellers",
+        "What's popular at Brew Haven?",
+        "Top items"
+      ],
+      "responses": [
+        "Dear User, Popular Items: Latte, croissant, cold brew. Best regards, Ella.",
+        "Dear User, Our top popular items are the Latte, Croissant, and Cold Brew. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "best_coffee",
+      "patterns": [
+        "What’s your best coffee?",
+        "Best selling coffee",
+        "Recommend coffee",
+        "Popular coffee",
+        "Best coffee at Brew Haven"
+      ],
+      "responses": [
+        "Dear User, Our most popular coffee is the Latte, followed by Cold Brew! Both are crafted with premium beans. Best regards, Ella.",
+        "Dear User, Customers favor our Latte as the top coffee, with Cold Brew right behind—both made from premium beans. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "recommend_vegan",
+      "patterns": [
+        "Vegan recommendations",
+        "What vegan items?",
+        "Vegan options",
+        "Vegan menu items",
+        "What's vegan?"
+      ],
+      "responses": [
+        "Dear User, For vegan: Cold Brew, Avocado Toast, Earl Grey. Best regards, Ella.",
+        "Dear User, We recommend Cold Brew, Avocado Toast (vegan option), and Earl Grey for vegan choices. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "recommend_gluten_free",
+      "patterns": [
+        "Gluten-free options?",
+        "Gluten-free recommendations",
+        "What's gluten-free?",
+        "Gluten-free items"
+      ],
+      "responses": [
+        "Dear User, For gluten-free: Espresso, Green Tea, Avocado Toast. Best regards, Ella.",
+        "Dear User, Gluten-free suggestions include Espresso, Green Tea, and Avocado Toast. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "recommend_low_calorie",
+      "patterns": [
+        "Low-calorie items?",
+        "Low-calorie recommendations",
+        "What's low-calorie?",
+        "Low-calorie options"
+      ],
+      "responses": [
+        "Dear User, For low-calorie: Espresso, Green Tea, Cold Brew. Best regards, Ella.",
+        "Dear User, Try Espresso, Green Tea, or Cold Brew for low-calorie options. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "payments",
+      "patterns": [
+        "Do you take credit cards?",
+        "Do you accept Mastercard?",
+        "Can I pay with Paypal?",
+        "Are you cash only?",
+        "Payment methods",
+        "What payments do you accept?"
+      ],
+      "responses": [
+        "Dear User, We accept VISA, Mastercard and Paypal. Best regards, Ella.",
+        "Dear User, We accept most major credit cards, and Paypal. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "delivery",
+      "patterns": [
+        "How long does delivery take?",
+        "How long does shipping take?",
+        "When do I get my delivery?",
+        "Delivery time",
+        "Shipping details"
+      ],
+      "responses": [
+        "Dear User, Delivery takes 2-4 days. Best regards, Ella.",
+        "Dear User, Shipping takes 2-4 days. Best regards, Ella."
+      ]
+    },
+    {
+      "tag": "unavailable_item",
+      "patterns": [
+        "Do you have hot chocolate?",
+        "Do you have pizza?",
+        "Is there ice cream?",
+        "Do you sell books?",
+        "Do you have smoothies?",
+        "Is there pasta?"
+      ],
+      "responses": [
+        "Dear User, that item isn’t available on Brew Haven’s current menu. Perhaps try our Latte? Best regards, Ella.",
+        "Dear User, We don't carry that item at Brew Haven right now. How about our Cold Brew instead? Best regards, Ella.",
+        "Dear User, Sorry, that's not on our menu. Consider trying our Avocado Toast? Best regards, Ella."
+      ]
+    }
+  ]
+}
